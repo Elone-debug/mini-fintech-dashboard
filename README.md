@@ -5,7 +5,7 @@ Mini Fintech Dashboard (FinTrack)
 Mini Fintech Dashboard (FinTrack) is a modern and responsive personal finance management application built using React and Vite. It enables users to manage their income and expenses, track their financial status through interactive visualizations, and gain useful insights into their spending habits.
 
 The application stores data locally using the browser's Local Storage, allowing users to retain their transactions even after refreshing or reopening the application.
-
+--
 ✨ Features
 Add income and expense transactions
 Edit existing transactions
@@ -25,6 +25,8 @@ Smooth page transitions and animations using Framer Motion
 Responsive design for different screen sizes
 Local Storage persistence
 
+---
+
 🛠️ Technologies Used
 React 18
 Vite
@@ -34,11 +36,15 @@ Recharts
 Framer Motion
 Lucide React
 
+---
+
 📦 Prerequisites
 Before running the project, make sure you have the following installed:
 
 Node.js (version 18 or later recommended)
 npm
+
+---
 
 ⚙️ Setup Instructions
 1. Clone the repository
@@ -50,7 +56,6 @@ npm install
 4. Start the development server
 npm run dev
 5. Open the application
-
 Open your browser and navigate to:
 
 http://localhost:5173
@@ -72,19 +77,24 @@ src/
 ├── App.jsx
 ├── main.jsx
 └── index.css
-🌐 Live Demo
 
-The application is deployed and accessible at:
+---
 
-(Update this section with your Vercel deployment URL after deployment.)
+## 🌐 Live Demo
 
-Example:
+The application is deployed and publicly accessible at:
 
-https://mini-fintech-dashboard.vercel.app
-📁 GitHub Repository
+https://mini-fintech-dashboard-eight.vercel.app
+
+---
+
+## 📁 GitHub Repository
 
 https://github.com/Elone-debug/mini-fintech-dashboard
 
-👨‍💻 Author
+---
 
-Elbin Sojan
+## 👨‍💻 Author
+
+**Elbin Sojan**
+
